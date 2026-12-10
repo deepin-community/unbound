@@ -29,6 +29,11 @@ unbound (1.26.2-0+deb13u1) trixie-security; urgency=medium
     configuration   Upstream:
     https://github.com/NLnetLabs/unbound/commit/33745387c65fa2423c879fc3
     b172e0d1c99ddc0b
+  * fix(cve): CVE-2026-133572 (medium) - Fix CVE-2026-133572, leak of
+    uninitialized heap memory on the cleartext error path of DNSCrypt
+    processing   Upstream:
+    https://github.com/NLnetLabs/unbound/commit/5ba5679207315f33a4fc0657
+    bc4761ecf937aca4
 
  -- Michael Tokarev <mjt@tls.msk.ru>  Wed, 21 Oct 2026 23:39:19 +0300
 
