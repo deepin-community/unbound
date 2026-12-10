@@ -44,6 +44,11 @@ unbound (1.26.2-0+deb13u1) trixie-security; urgency=medium
     jostled out   Upstream:
     https://github.com/NLnetLabs/unbound/commit/86e716e01456c4a5e4f96ee2
     8ae8b41cbc128a1b.patch
+  * fix(cve): CVE-2026-134912 (low) - Fix CVE-2026-134912, Case-
+    sensitive comparison for DNS64 PTR query can partially deny
+    synthesis   Upstream:
+    https://github.com/NLnetLabs/unbound/commit/04bde39730909d8462a56ffa
+    594dd80387a9e928
 
  -- Michael Tokarev <mjt@tls.msk.ru>  Wed, 21 Oct 2026 23:39:19 +0300
 
