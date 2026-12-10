@@ -16,6 +16,39 @@ unbound (1.26.2-0+deb13u1) trixie-security; urgency=medium
    o CVE-2026-35501 - severity: LOW
      Bypass of a configured island trust anchor underneath an insecure
      parent from an atacker-controlled NSEC record
+  * fix(cve): CVE-2026-137154 (medium) - Fix CVE-2026-137154, Possible
+    denial of service with tcp-connection-limit   Upstream:
+    https://github.com/NLnetLabs/unbound/commit/75467e8fc4593770902355ab
+    af140fd55043481b
+  * fix(cve): CVE-2026-134904 (medium) - Fix CVE-2026-134904, possible
+    crash when combining fast_reload, respip and tags   Upstream:
+    https://github.com/NLnetLabs/unbound/commit/a90f58d06700d26af1f0f098
+    58d35248c40de307
+  * fix(cve): CVE-2026-134918 (medium) - Fix CVE-2026-134918, Possible
+    crash when combining fast_reload and logically malformed
+    configuration   Upstream:
+    https://github.com/NLnetLabs/unbound/commit/33745387c65fa2423c879fc3
+    b172e0d1c99ddc0b
+  * fix(cve): CVE-2026-133572 (medium) - Fix CVE-2026-133572, leak of
+    uninitialized heap memory on the cleartext error path of DNSCrypt
+    processing   Upstream:
+    https://github.com/NLnetLabs/unbound/commit/5ba5679207315f33a4fc0657
+    bc4761ecf937aca4
+  * fix(cve): CVE-2026-134909 (medium) - Fix CVE-2026-134909, Race
+    condition on TCP outbound traffic could lead to denial of service
+    Upstream:
+    https://github.com/NLnetLabs/unbound/commit/bb7319ebe6939060ffd22167
+    33ffc789a1b8cca0
+  * fix(cve): CVE-2026-129554 (medium) - Fix CVE-2026-129554, Possible
+    heap use-after-free when a client query over a stream transport is
+    jostled out   Upstream:
+    https://github.com/NLnetLabs/unbound/commit/86e716e01456c4a5e4f96ee2
+    8ae8b41cbc128a1b.patch
+  * fix(cve): CVE-2026-134912 (low) - Fix CVE-2026-134912, Case-
+    sensitive comparison for DNS64 PTR query can partially deny
+    synthesis   Upstream:
+    https://github.com/NLnetLabs/unbound/commit/04bde39730909d8462a56ffa
+    594dd80387a9e928
 
  -- Michael Tokarev <mjt@tls.msk.ru>  Wed, 21 Oct 2026 23:39:19 +0300
 
