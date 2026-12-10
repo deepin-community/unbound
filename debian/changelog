@@ -1,3 +1,13 @@
+unbound (1.26.2-0+deb13u1deepin1) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-133569 (critical) - Fix CVE-2026-133569, Possible
+    arbitrary code execution when jostling a DNS-over-QUIC stream
+    Upstream:
+    https://github.com/NLnetLabs/unbound/commit/69e9756f9a4aeee88914086f
+    d344035e1f379f5e
+
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 10 Dec 2026 08:08:02 +0800
+
 unbound (1.26.2-0+deb13u1) trixie-security; urgency=medium
 
   * new upstream security/bugfix release:
