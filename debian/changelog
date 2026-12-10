@@ -24,6 +24,11 @@ unbound (1.26.2-0+deb13u1) trixie-security; urgency=medium
     crash when combining fast_reload, respip and tags   Upstream:
     https://github.com/NLnetLabs/unbound/commit/a90f58d06700d26af1f0f098
     58d35248c40de307
+  * fix(cve): CVE-2026-134918 (medium) - Fix CVE-2026-134918, Possible
+    crash when combining fast_reload and logically malformed
+    configuration   Upstream:
+    https://github.com/NLnetLabs/unbound/commit/33745387c65fa2423c879fc3
+    b172e0d1c99ddc0b
 
  -- Michael Tokarev <mjt@tls.msk.ru>  Wed, 21 Oct 2026 23:39:19 +0300
 
