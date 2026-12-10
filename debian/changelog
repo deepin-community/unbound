@@ -34,6 +34,11 @@ unbound (1.26.2-0+deb13u1) trixie-security; urgency=medium
     processing   Upstream:
     https://github.com/NLnetLabs/unbound/commit/5ba5679207315f33a4fc0657
     bc4761ecf937aca4
+  * fix(cve): CVE-2026-134909 (medium) - Fix CVE-2026-134909, Race
+    condition on TCP outbound traffic could lead to denial of service
+    Upstream:
+    https://github.com/NLnetLabs/unbound/commit/bb7319ebe6939060ffd22167
+    33ffc789a1b8cca0
 
  -- Michael Tokarev <mjt@tls.msk.ru>  Wed, 21 Oct 2026 23:39:19 +0300
 
