@@ -16,6 +16,10 @@ unbound (1.26.2-0+deb13u1) trixie-security; urgency=medium
    o CVE-2026-35501 - severity: LOW
      Bypass of a configured island trust anchor underneath an insecure
      parent from an atacker-controlled NSEC record
+  * fix(cve): CVE-2026-137154 (medium) - Fix CVE-2026-137154, Possible
+    denial of service with tcp-connection-limit   Upstream:
+    https://github.com/NLnetLabs/unbound/commit/75467e8fc4593770902355ab
+    af140fd55043481b
 
  -- Michael Tokarev <mjt@tls.msk.ru>  Wed, 21 Oct 2026 23:39:19 +0300
 
