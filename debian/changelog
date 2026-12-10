@@ -39,6 +39,11 @@ unbound (1.26.2-0+deb13u1) trixie-security; urgency=medium
     Upstream:
     https://github.com/NLnetLabs/unbound/commit/bb7319ebe6939060ffd22167
     33ffc789a1b8cca0
+  * fix(cve): CVE-2026-129554 (medium) - Fix CVE-2026-129554, Possible
+    heap use-after-free when a client query over a stream transport is
+    jostled out   Upstream:
+    https://github.com/NLnetLabs/unbound/commit/86e716e01456c4a5e4f96ee2
+    8ae8b41cbc128a1b.patch
 
  -- Michael Tokarev <mjt@tls.msk.ru>  Wed, 21 Oct 2026 23:39:19 +0300
 
