@@ -1,1 +1,4 @@
 do-not-chown-control-socket.patch
+CVE-2026-133569.patch
+CVE-2026-133557.patch
+CVE-2026-129515.patch
