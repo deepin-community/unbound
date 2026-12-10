@@ -5,6 +5,11 @@ unbound (1.26.2-0+deb13u1deepin1) unstable; urgency=medium
     Upstream:
     https://github.com/NLnetLabs/unbound/commit/69e9756f9a4aeee88914086f
     d344035e1f379f5e
+  * fix(cve): CVE-2026-133557 (critical) - Fix CVE-2026-133557, Possible
+    arbitrary code execution via the DNS-over-QUIC acknowledgment
+    callback   Upstream:
+    https://github.com/NLnetLabs/unbound/commit/8b385138204a6b2d8509acda
+    d7d050dafd16f917
 
  -- deepin-ci-robot <packages@deepin.org>  Thu, 10 Dec 2026 08:08:02 +0800
 
